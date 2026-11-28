@@ -253,50 +253,8 @@ export default function Home() {
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
   const [touchStart, setTouchStart] = useState<number | null>(null);
   const [touchEnd, setTouchEnd] = useState<number | null>(null);
-  const [isVisible, setIsVisible] = useState(false);
+  const [isVisible] = useState(true);
   const depoimentos = Array.from({ length: 10 }, (_, i) => i + 1);
-
-  useEffect(() => {
-    const SECONDS_TO_DISPLAY = 11 * 60 + 45;
-    let attempts = 0;
-    let elsDisplayed = false;
-    const alreadyDisplayedKey = `alreadyElsDisplayed${SECONDS_TO_DISPLAY}`;
-    const alreadyElsDisplayed = localStorage.getItem(alreadyDisplayedKey);
-
-    const showHiddenElements = function () {
-      elsDisplayed = true;
-      setIsVisible(true);
-      localStorage.setItem(alreadyDisplayedKey, "true");
-    };
-
-    const startWatchVideoProgress = function () {
-      const player = (window as unknown as { smartplayer?: { instances?: any[] } })
-        .smartplayer;
-      if (!player || !(player.instances && player.instances.length)) {
-        if (attempts >= 10) return;
-        attempts += 1;
-        window.setTimeout(() => {
-          startWatchVideoProgress();
-        }, 1000);
-        return;
-      }
-
-      player.instances[0].on("timeupdate", () => {
-        const instance = player.instances?.[0];
-        if (!instance || elsDisplayed || instance.smartAutoPlay) return;
-        if ((instance.video?.currentTime ?? 0) < SECONDS_TO_DISPLAY) return;
-        showHiddenElements();
-      });
-    };
-
-    if (alreadyElsDisplayed === "true") {
-      window.setTimeout(() => {
-        showHiddenElements();
-      }, 100);
-    } else {
-      startWatchVideoProgress();
-    }
-  }, []);
 
   // Suporte para swipe em mobile
   const minSwipeDistance = 50;
@@ -463,7 +421,7 @@ export default function Home() {
                   shimmerDuration="3s"
                   className="font-semibold text-sm md:text-base"
                 >
-                  Assista ao vídeo antes de seguir
+                  Assista ao vídeo
                 </ShimmerButton>
               </div>
 
@@ -963,9 +921,9 @@ export default function Home() {
                   </p>
                   <p className="text-3xl md:text-4xl lg:text-5xl text-[#FF7167] mb-2">
                     <span className="text-xl md:text-2xl lg:text-3xl font-semibold text-[#450655]">12x de </span>
-                    <span className="text-4xl md:text-5xl lg:text-6xl font-extrabold italic">R$ 98</span>
+                    <span className="text-4xl md:text-5xl lg:text-6xl font-extrabold italic">R$ 49,90</span>
                   </p>
-                  <p className="text-base md:text-lg lg:text-xl text-[#450655]">ou R$ 947,58 à vista</p>
+                  <p className="text-base md:text-lg lg:text-xl text-[#450655]">ou <span className="line-through opacity-60">R$ 947,58</span> <span className="font-bold">R$ 473,79</span> à vista</p>
                 </div>
                 <a href="https://pay.hotmart.com/L102866611N" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors w-full max-w-md shadow-lg border-2 border-white inline-block text-center whitespace-nowrap">
                   ENTRAR PARA A ALDEIA SINGULAR

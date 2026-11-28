@@ -354,7 +354,7 @@ export default function IV() {
                   shimmerDuration="3s"
                   className="font-semibold text-sm md:text-base"
                 >
-                  Assista ao vídeo antes de seguir
+                  Assista ao vídeo
                 </ShimmerButton>
               </div>
               
@@ -760,9 +760,9 @@ export default function IV() {
                   </p>
                   <p className="text-3xl md:text-4xl lg:text-5xl text-[#FF7167] mb-2">
                     <span className="text-xl md:text-2xl lg:text-3xl font-semibold text-[#450655]">12x de </span>
-                    <span className="text-4xl md:text-5xl lg:text-6xl font-extrabold italic">R$ 98</span>
+                    <span className="text-4xl md:text-5xl lg:text-6xl font-extrabold italic">R$ 49,90</span>
                   </p>
-                  <p className="text-base md:text-lg lg:text-xl text-[#450655]">ou R$ 947,58 à vista</p>
+                  <p className="text-base md:text-lg lg:text-xl text-[#450655]">ou <span className="line-through opacity-60">R$ 947,58</span> <span className="font-bold">R$ 473,79</span> à vista</p>
                 </div>
                 <a href="https://pay.hotmart.com/L102866611N" target="_blank" rel="noopener noreferrer" className="bg-[#FF7167] hover:bg-[#FF5A4D] text-white font-bold py-3 px-4 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors w-full max-w-md shadow-lg border-2 border-white inline-block text-center whitespace-nowrap">
                  ENTRAR PARA A ALDEIA SINGULAR
