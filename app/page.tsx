@@ -925,7 +925,7 @@ export default function Home() {
                   </p>
                   <p className="text-base md:text-lg lg:text-xl text-[#450655]">ou <span className="line-through opacity-60">R$ 947,58</span> <span className="font-bold">R$ 473,79</span> à vista</p>
                 </div>
-                <a href="https://pay.hotmart.com/L102866611N" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors w-full max-w-md shadow-lg border-2 border-white inline-block text-center whitespace-nowrap">
+                <a href="https://pay.hotmart.com/L102866611N?off=hapcg0sx" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors w-full max-w-md shadow-lg border-2 border-white inline-block text-center whitespace-nowrap">
                   ENTRAR PARA A ALDEIA SINGULAR
                 </a>
                 <div className="mt-4 md:mt-6 flex flex-col items-center">
@@ -961,7 +961,7 @@ export default function Home() {
             <p><span className="text-[#F9B214]">Filhos</span> compreendidos.</p>
             <p><span className="text-[#F9B214]">Lares</span> fortalecidos.</p>
           </div>
-          <a href="https://pay.hotmart.com/L102866611N" target="_blank" rel="noopener noreferrer" className="bg-[#FF7167] hover:bg-[#FF5A4D] text-white font-bold py-3 px-6 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors shadow-lg border-2 border-white inline-block">
+          <a href="https://pay.hotmart.com/L102866611N?off=hapcg0sx" target="_blank" rel="noopener noreferrer" className="bg-[#FF7167] hover:bg-[#FF5A4D] text-white font-bold py-3 px-6 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors shadow-lg border-2 border-white inline-block">
             QUERO ENTRAR PARA A ALDEIA SINGULAR
           </a>
         </div>
@@ -1007,7 +1007,7 @@ export default function Home() {
                   <span>Fale conosco</span>
                 </a>
                 <a
-                  href="https://pay.hotmart.com/L102866611N"
+                  href="https://pay.hotmart.com/L102866611N?off=hapcg0sx"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-[#FF7167] hover:bg-[#FF5A4D] text-white font-bold py-3 px-6 md:py-4 md:px-8 rounded-full text-sm md:text-base lg:text-lg transition-colors shadow-lg border-2 border-white inline-block"
